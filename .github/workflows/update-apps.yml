@@ -1,0 +1,23 @@
+name: update-apps
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node build-apps.mjs
+      - name: Commit apps.json
+        run: |
+          git config user.name "we-app-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add apps.json
+          git diff --cached --quiet || git commit -m "update apps.json"
+          git push
