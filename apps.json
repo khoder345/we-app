@@ -230,12 +230,12 @@
     "name": "اف-درويد",
     "summary": "متجر التطبيقات الذي يحترم الحرية والخصوصية",
     "cat": "أدوات",
-    "version": "2.0.3",
-    "size": "12.2 MB",
+    "version": "2.1.0-alpha1",
+    "size": "12.5 MB",
     "icon": "https://f-droid.org/repo/org.fdroid.fdroid/en-US/icon_0slNR8J9edqDZDoyWABFZrqQONU9EyiNVwM6B3Jui_Q=.png",
     "screenshots": [],
-    "apk": "https://f-droid.org/repo/org.fdroid.fdroid_2000053.apk",
-    "sha256": "dac55a0d17b1edf7e7286b48cfbd70c7c52fbb32a00af062c68830a437c47959",
+    "apk": "https://f-droid.org/repo/org.fdroid.fdroid_2001001.apk",
+    "sha256": "599571f1c5ca13d6fc9aaff36fde36d754b91d09fa4e910f8530ba25033f29aa",
     "license": "GPL-3.0-or-later",
     "source": "https://gitlab.com/fdroid/fdroidclient"
   }
